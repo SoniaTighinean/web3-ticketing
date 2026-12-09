@@ -1,0 +1,3 @@
+
+ALTER TABLE ticket
+    ALTER COLUMN token_id DROP NOT NULL;
